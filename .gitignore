@@ -1,0 +1,41 @@
+# Godot generated cache
+.godot/
+.import/
+
+# Godot generated import metadata
+*.import
+
+# Local/export artifacts
+export_credentials.cfg
+*.translation
+*.tmp
+*.remap
+
+# Builds and exported binaries
+build/
+builds/
+dist/
+exports/
+*.exe
+*.pck
+*.zip
+
+# Local source/reference media, not used directly by the game
+_source_apng_assets/
+src/
+draft_preview/
+
+# Logs and crash dumps
+*.log
+*.dmp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Codex/local agent state
+.agents/
+.codex/
